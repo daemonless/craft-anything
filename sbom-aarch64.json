@@ -1,11 +1,11 @@
 {
-  "generated": "2027-01-01T00:41:37Z",
+  "generated": "2027-01-01T22:57:54Z",
   "image": "craft-anything",
   "tags": {
     "latest-aarch64": {
       "app_version": "0.8.0",
       "arch": "aarch64",
-      "generated": "2027-01-01T00:39:44Z",
+      "generated": "2027-01-01T22:57:00Z",
       "packages": {
         "dotnet": [],
         "freebsd": [
