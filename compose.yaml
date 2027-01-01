@@ -3,7 +3,7 @@ name: craft-anything
 x-daemonless:
   title: "Craft Anything"
   icon: ":material-wrench-outline:"
-  category: "Productivity"
+  category: "Productivity & Docs"
   description: "See how any website, app or game works, then have AI build your own version; an open-source, clean-room engine in pure Rust, served as a WebAssembly web app on FreeBSD."
   upstream_url: "https://github.com/storytold/craft-anything"
   web_url: "https://getartcraft.com/apps/craft-anything"
